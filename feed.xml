@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Test RSS Feed</title>
+    <link>https://tsuevilmi.github.io/tset-rss/</link>
+    <description>Тестовая RSS-лента</description>
+    <language>ru</language>
+
+    <item>
+      <title>Тестовая новость №1</title>
+      <description>Первая запись RSS-ленты.</description>
+      <guid isPermaLink="false">test-001</guid>
+    </item>
+
+    <item>
+      <title>Тестовая новость №2</title>
+      <description>Вторая запись RSS-ленты.</description>
+      <guid isPermaLink="false">test-002</guid>
+    </item>
+
+    <item>
+      <title>Тестовая новость №3</title>
+      <description>Третья запись RSS-ленты.</description>
+      <guid isPermaLink="false">test-003</guid>
+    </item>
+
+  </channel>
+</rss>
